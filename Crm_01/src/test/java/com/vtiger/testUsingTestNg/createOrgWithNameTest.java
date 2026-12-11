@@ -34,7 +34,7 @@ public class createOrgWithNameTest extends BaseClass{
 		JavaUtility ju=new JavaUtility();
 		int randomint=ju.randomNumber();
 		String path="C:\\Users\\sdhan\\OneDrive\\Documents\\orgnames.xlsx";
-		String orgname=fis.getDataFromExcelFile(path, "org", 2, 2)+randomint+"";
+		String orgname=fis.getDataFromExcelFile(path, "org", 3, 2)+randomint+"";
 		OrgnaizationPage orgpage=new OrgnaizationPage(utilCobj.getDriver());
 		act.clickElement(orgpage.getNewOrg());
 		orgpage.getAccNameField(orgname);
