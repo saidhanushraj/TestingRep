@@ -9,7 +9,7 @@ public class UtilityClassObject {
 	public static ThreadLocal<WebDriver> driver=new ThreadLocal<WebDriver>();
 	public static ThreadLocal<ExtentTest> test=new ThreadLocal<ExtentTest>(); 	
 	
-	public void setDriver(WebDriver sdriver)
+	public static void setDriver(WebDriver sdriver)
 	{
 		driver.set(sdriver);
 	}
