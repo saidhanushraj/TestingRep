@@ -34,7 +34,7 @@ public class BaseClass {
 		@Parameters("BROWSER")
 		@BeforeClass(alwaysRun = true)
 		public void configBC(@Optional String BROWSER) throws Throwable {
-			String path="C:\\Users\\sdhan\\OneDrive\\Documents\\SeleniumHTMLFiles\\Commondata1.properties";
+			String path="C:\\Users\\sdhan\\git\\CRMProject\\Crm_01\\src\\main\\resources\\commondata.properties";
 			if(BROWSER ==null || BROWSER.isEmpty()) {
 			BROWSER=fis.getDataFromPropertyFile(path, "browser");
 			}
@@ -48,7 +48,7 @@ public class BaseClass {
 		
 		@BeforeMethod(alwaysRun = true)
 		public void configBM() throws Throwable {
-			String path="C:\\Users\\sdhan\\OneDrive\\Documents\\SeleniumHTMLFiles\\Commondata1.properties";
+			String path="C:\\Users\\sdhan\\git\\CRMProject\\Crm_01\\src\\main\\resources\\commondata.properties";
 			String USERNAME=fis.getDataFromPropertyFile(path, "username");
 			String PASSWORD=fis.getDataFromPropertyFile(path, "password");
 			LoginPage lp=new LoginPage(utilCobj.getDriver());
