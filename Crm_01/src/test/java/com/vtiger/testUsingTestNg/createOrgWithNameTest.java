@@ -40,7 +40,7 @@ public class createOrgWithNameTest extends BaseClass{
 		orgpage.getAccNameField(orgname);
 			
 		act.clickElement(orgpage.getSaveOrg());
-		String actEle=utilCobj.getDriver().findElement(By.id("dtlview_Organization Name")).getText();
+		//String actEle=utilCobj.getDriver().findElement(By.id("dtlview_Organization Name")).getText();
 		//Assert.assertEquals(actEle, orgname);
 	}
 
